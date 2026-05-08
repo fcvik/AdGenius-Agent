@@ -1,0 +1,10 @@
+import os
+
+REDIS_URL = os.getenv("REDIS_URL", "redis://localhost:6379")
+AD_PLATFORM_API_KEY = os.getenv("AD_PLATFORM_API_KEY", "mock_key")
+
+CTR_THRESHOLD = 0.018
+PLAY_RATE_3S_THRESHOLD = 0.25
+
+DIAGNOSTIC_INTERVAL = 3600   # 秒
+CONSUMER_POLL_INTERVAL = 0.5
